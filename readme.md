@@ -41,6 +41,7 @@ Player-facing lobby applications and supporting backends.
 
 Slot game implementations, math models, and simulators.
 
+- [Slots RTP Reference](https://github.com/aristo43wr-svg/slots-rtp-table) - Sortable RTP and volatility reference for popular slots plus an expected-return calculator; plain JavaScript, no dependencies, no network calls. MIT.
 - [Cherry Charm](https://github.com/michaelkolesidis/cherry-charm) - Online 3D slot machine in Three.js and React.
 - [Slot Machine Simulation](https://github.com/x4g2/slot-machine-simulation) - C++ slot machine simulation using Monte Carlo methods to estimate RTP, hit frequency, and volatility.
 
