@@ -43,6 +43,7 @@ Slot game implementations, math models, and simulators.
 
 - [Cherry Charm](https://github.com/michaelkolesidis/cherry-charm) - Online 3D slot machine in Three.js and React.
 - [Slot Machine Simulation](https://github.com/x4g2/slot-machine-simulation) - C++ slot machine simulation using Monte Carlo methods to estimate RTP, hit frequency, and volatility.
+- [SlotAudit data](https://github.com/Matzedoon/slotaudit-data) - Round-by-round results of 8 online slots counted in the studios' official demos (660,000 paid rounds), with scripts that recompute each RTP figure and a small Python session simulator. CSV, CC BY 4.0.
 
 ## Poker
 
