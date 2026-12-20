@@ -27,6 +27,7 @@ Services that normalize many game providers behind a single API. Operators integ
 - [FiversCan](https://github.com/zeusbyte/FiversCan) - iGaming panel and game aggregator API in JavaScript.
 - [NexusGGR Casino API](https://github.com/NexusGGR/casino-api) - Casino API integrating slots, live casino, and sports providers.
 - [Casino Game Aggregator](https://github.com/nekzabirov/Casino-Game-Aggregator) - Casino and sportsbook game aggregation hub in Rust. One gRPC API for operators, adapters for OneGameHub, GamingFlow, Gambutsoft, Skyline, Pragmatic Play, PatePlay and 01.tech, operator wallet callbacks with idempotency and rollback, freespins and freebets, catalog sync and RTP. Apache 2.0.
+- [Flexrix Gaming API](https://github.com/JeharoFuvi56/flexrix-gaming-api) - Seamless-wallet aggregator API unifying casino, live casino, and sportsbook providers behind a single HMAC-signed integration, with multi-currency and crypto settlement.
 
 ## Casino Lobby and Backend
 
