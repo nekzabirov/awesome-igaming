@@ -66,6 +66,7 @@ Sportsbook backends, odds tooling, and betting platforms.
 - [OddsRelay Python client](https://github.com/oddsrelay/oddsrelay-python) - Read-only Python client for OddsRelay, an odds data feed with raw bookmaker prices for the UK & Ireland and 20 more regions and, for the UK & Ireland, prices from the Betfair, Smarkets and Matchbook exchanges, for operators and trading teams that need a price reference. Standard library only, MIT License, no bet placement.
 - [ParlayAPI MCP Server](https://github.com/JacobiusMakes/parlay-api-mcp) - Open-source MCP server for sportsbook odds, player props, and prediction-market data, with keyless catalog tools.
 - [PinnFeed MCP](https://github.com/pinnfeed/pinnfeed-mcp) - Hosted MCP server for live and prematch Pinnacle odds with no-vig fair prices, price drops and closing lines; free plan with REST docs.
+- [bonus-nko-cash-combinations](https://github.com/smnmrnv/bonus-nko-cash-combinations) - Educational JavaScript reference for cash combinations, per-line rounding, and pending returns. MIT License.
 
 ## Provably Fair and RNG
 
