@@ -36,6 +36,7 @@ Player-facing lobby applications and supporting backends.
 - [GoldenX Casino Site](https://github.com/MortalSoft/GoldenX-CASINO-SITE) - All-in-one online casino software with customizable games and SEO-optimized design.
 - [Bowie Backend](https://github.com/ryan-west-casino/bowie-backend) - Backend for a casino lobby application.
 - [Currency Exchange Service](https://github.com/nekzabirov/Currency-Exchange-Service) - gRPC currency conversion and exchange-rate service in Rust for wallets and casino backends. Exact integer money units, in-memory rates, pluggable providers (OpenExchangeRates, Coinbase, CoinGecko). Apache 2.0.
+- [Taker Casino](https://github.com/JeharoFuvi56/taker-casino-script) - Online casino platform on Laravel 7 with a Vue.js frontend and a Node.js realtime service; slot aggregator integration, live casino, and original games (mines, dice, wheel, plinko, crash).
 
 ## Slot Machines
 
