@@ -43,9 +43,9 @@ Player-facing lobby applications and supporting backends.
 
 Slot game implementations, math models, and simulators.
 
-- [Slots RTP Reference](https://github.com/aristo43wr-svg/slots-rtp-table) - Sortable RTP and volatility reference for popular slots plus an expected-return calculator; plain JavaScript, no dependencies, no network calls. MIT.
 - [Cherry Charm](https://github.com/michaelkolesidis/cherry-charm) - Online 3D slot machine in Three.js and React.
 - [Slot Machine Simulation](https://github.com/x4g2/slot-machine-simulation) - C++ slot machine simulation using Monte Carlo methods to estimate RTP, hit frequency, and volatility.
+- [Slots RTP Reference](https://github.com/aristo43wr-svg/slots-rtp-table) - Sortable RTP and volatility reference for popular slots plus an expected-return calculator; plain JavaScript, no dependencies, no network calls. MIT.
 - [SlotAudit data](https://github.com/Matzedoon/slotaudit-data) - Round-by-round results of 8 online slots counted in the studios' official demos (660,000 paid rounds), with scripts that recompute each RTP figure and a small Python session simulator. CSV, CC BY 4.0.
 
 ## Poker
@@ -78,7 +78,6 @@ Random number generation and provably-fair primitives used in crypto and regulat
 - [Provably Fair RNG](https://github.com/dinethlive/provably-fair-rng) - Regulator-credible, open-source RNG for online gambling, in TypeScript.
 - [Provably Fair Casino Games](https://github.com/nekzabirov/Provably-Fair-Casino-Games) - Self-hosted casino games (Mines, Crash, Plinko, Lucky Cups, PvP wheel, Lottery) in Kotlin/Ktor with Vue, Pixi.js and Three.js clients. Outcomes derive from server and player seeds plus a public TON block hash. Apache 2.0.
 - [provably-fair-verifier](https://github.com/cryptoplayguide/provably-fair-verifier) - Open-source browser verifier that recomputes HMAC-SHA256 server/client seed outcomes for Dice, Limbo, Crash, Mines and Plinko (Plinko drop path only, no multipliers). MIT License.
-
 - [Biribi Contracts](https://github.com/BiribiNet/contracts) - Solidity contracts for shared roulette rounds on Arbitrum One. Chainlink VRF supplies randomness, and separate token vaults settle bets in each asset. MIT License.
 
 ## General Game Backends
