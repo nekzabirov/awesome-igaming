@@ -67,6 +67,7 @@ Sportsbook backends, odds tooling, and betting platforms.
 - [ParlayAPI MCP Server](https://github.com/JacobiusMakes/parlay-api-mcp) - Open-source MCP server for sportsbook odds, player props, and prediction-market data, with keyless catalog tools.
 - [PinnFeed MCP](https://github.com/pinnfeed/pinnfeed-mcp) - Hosted MCP server for live and prematch Pinnacle odds with no-vig fair prices, price drops and closing lines; free plan with REST docs.
 - [bonus-nko-cash-combinations](https://github.com/smnmrnv/bonus-nko-cash-combinations) - Educational JavaScript reference for cash combinations, per-line rounding, and pending returns. MIT License.
+- [fggguide-betting-calculators](https://github.com/johnnyangelcoder/fggguide-betting-calculators) - Vanilla JavaScript helpers that settle football Asian handicap and over/under bets, including quarter lines, with decimal or Hong Kong odds input.
 
 ## Provably Fair and RNG
 
