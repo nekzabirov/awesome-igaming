@@ -47,6 +47,7 @@ Slot game implementations, math models, and simulators.
 - [Slot Machine Simulation](https://github.com/x4g2/slot-machine-simulation) - C++ slot machine simulation using Monte Carlo methods to estimate RTP, hit frequency, and volatility.
 - [Slots RTP Reference](https://github.com/aristo43wr-svg/slots-rtp-table) - Sortable RTP and volatility reference for popular slots plus an expected-return calculator; plain JavaScript, no dependencies, no network calls. MIT.
 - [SlotAudit data](https://github.com/Matzedoon/slotaudit-data) - Round-by-round results of 8 online slots counted in the studios' official demos (660,000 paid rounds), with scripts that recompute each RTP figure and a small Python session simulator. CSV, CC BY 4.0.
+- [casino-rtp-monte-carlo](https://github.com/Kuldar-K/casino-rtp-monte-carlo) - Fixed-seed Python Monte Carlo simulator that runs 1,000,000 rounds each for Dice, Plinko and Crash at 1%, 2% and 3% house-edge tiers, with per-run RTP, staked and returned figures committed under results/. MIT License.
 
 ## Poker
 
