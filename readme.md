@@ -69,6 +69,7 @@ Sportsbook backends, odds tooling, and betting platforms.
 - [PinnFeed MCP](https://github.com/pinnfeed/pinnfeed-mcp) - Hosted MCP server for live and prematch Pinnacle odds with no-vig fair prices, price drops and closing lines; free plan with REST docs.
 - [bonus-nko-cash-combinations](https://github.com/smnmrnv/bonus-nko-cash-combinations) - Educational JavaScript reference for cash combinations, per-line rounding, and pending returns. MIT License.
 - [fggguide-betting-calculators](https://github.com/johnnyangelcoder/fggguide-betting-calculators) - Vanilla JavaScript helpers that settle football Asian handicap and over/under bets, including quarter lines, with decimal or Hong Kong odds input.
+- [OddiseusWire](https://oddiwire.com/docs.html) - Hosted esports odds API and MCP server with live and pre-match prices and no-vig probabilities for League of Legends, CS2, Dota 2, Valorant and more. Read-only, with public documentation and a free plan.
 
 ## Provably Fair and RNG
 
