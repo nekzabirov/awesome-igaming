@@ -79,6 +79,7 @@ Random number generation and provably-fair primitives used in crypto and regulat
 - [Provably Fair Casino Games](https://github.com/nekzabirov/Provably-Fair-Casino-Games) - Self-hosted casino games (Mines, Crash, Plinko, Lucky Cups, PvP wheel, Lottery) in Kotlin/Ktor with Vue, Pixi.js and Three.js clients. Outcomes derive from server and player seeds plus a public TON block hash. Apache 2.0.
 - [provably-fair-verifier](https://github.com/cryptoplayguide/provably-fair-verifier) - Open-source browser verifier that recomputes HMAC-SHA256 server/client seed outcomes for Dice, Limbo, Crash, Mines and Plinko (Plinko drop path only, no multipliers). MIT License.
 - [Biribi Contracts](https://github.com/BiribiNet/contracts) - Solidity contracts for shared roulette rounds on Arbitrum One. Chainlink VRF supplies randomness, and separate token vaults settle bets in each asset. MIT License.
+- [Provably Fair Verifier](https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io) - Browser verifier and dependency-free JavaScript module that checks a server seed commitment and replays hi-lo card draws and weighted case openings from HMAC-SHA256 or HMAC-SHA512 seeds. MIT License.
 
 ## General Game Backends
 
